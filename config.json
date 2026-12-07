@@ -677,7 +677,8 @@
       "PerfectWeek",
       "Followers",
       "Experience",
-      "Elite"
+      "Elite",
+      "ProfileCrafter"
     ],
     "sort": "rank",
     "highlight": [
