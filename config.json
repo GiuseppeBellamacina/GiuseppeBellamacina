@@ -605,7 +605,8 @@
   },
   "heatmap": {
     "mode": "pacman",
-    "pacmanGames": 2
+    "pacmanGames": 2,
+    "pacmanMaze": "classic"
   },
   "includePrivate": true,
   "card": {
@@ -640,8 +641,8 @@
   "header": {
     "rankThickness": 10,
     "frame": "pixel",
-    "rankStyle": "hexagon",
-    "flag": "assets/img/flag.svg"
+    "flag": "assets/img/flag.svg",
+    "rankStyle": "hexagon"
   },
   "streak": {
     "excludeDaysLabel": false,
@@ -657,32 +658,33 @@
       "Issues",
       "Reviews",
       "PullRequest",
-      "OverNineThousand",
+      "TenKCommits",
       "MultiLanguage",
-      "PerfectMonth",
-      "Marathon",
+      "TwelveMonths",
+      "HundredDays",
       "Phoenix",
-      "Elite",
       "FridayDeployer",
-      "Hacktoberfest",
-      "TrickOrCommit",
       "Friday13",
-      "Day256",
       "MayTheFourth",
-      "ProfileCrafter",
-      "OldGuard",
-      "Sharpshooter"
+      "TrickOrCommit",
+      "OldGuard"
     ],
     "hideTitles": [
       "PerfectWeek",
       "Followers",
       "Experience",
-      "Elite",
-      "ProfileCrafter"
+      "ProfileCrafter",
+      "OverNineThousand",
+      "Marathon",
+      "PerfectMonth",
+      "Hacktoberfest",
+      "Day256",
+      "Sharpshooter",
+      "Elite"
     ],
     "sort": "rank",
     "highlight": [
-      "OverNineThousand"
+      "TenKCommits"
     ]
   },
   "marquee": {
